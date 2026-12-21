@@ -30,7 +30,7 @@ export const name = 'dsh-scissors'
 export const inject = ['webServer']
 
 const PREFIX = '/.dsh-scissors'
-const VERSION = '0.1.0'
+const VERSION = '0.1.1'
 
 /** One native overlay at a time; the OS selector is effectively modal. */
 let active = null

@@ -1,6 +1,6 @@
 {
   "name": "dsh-scissors",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "main": "index.js",
   "icon": "./icon.svg",
@@ -25,7 +25,7 @@
     "url": "https://github.com/Lion2c/dsh-scissors/issues"
   },
   "engines": {
-    "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+    "dsh": ">=0.2.2-rc.1 <0.4.0-0"
   },
   "publishConfig": {
     "access": "public"

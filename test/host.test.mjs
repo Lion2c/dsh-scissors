@@ -62,7 +62,7 @@ test('health reports the platform and a stable shape', async () => {
   assert.equal(status, 200)
   assert.equal(typeof body.supported, 'boolean')
   assert.equal(typeof body.hideSupported, 'boolean')
-  assert.equal(body.version, '0.1.0')
+  assert.equal(body.version, '0.1.1')
   assert.equal(body.busy, false)
   assert.equal(typeof body.platform, 'string')
   assert.equal(typeof body.backend, 'string')
